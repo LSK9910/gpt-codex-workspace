@@ -1,0 +1,22 @@
+# Muse Learning
+
+Muse 스킬과 학습 방법을 모아두는 개인 저장소다.
+
+실제 실행은 Muse 작업 공간에 설치된 스킬이 담당하고, 이 저장소는 백업·버전 관리·재설치용 보관본이다. 여기 파일을 고쳐도 설치된 스킬에 자동 반영되지는 않는다.
+
+## 스킬 목록
+
+| 스킬 | 설명 |
+| --- | --- |
+| [muse-active-learning](skills/muse-active-learning/SKILL.md) | 어려운 작업에서 막혔을 때 기억 확인 → 외부 조사 → 검증 → 방법 기록으로 이어지는 능동 학습 절차 (한글판). 간단한 작업은 거치지 않는다. |
+
+## 설치 방법
+
+1. `skills/` 아래 원하는 스킬 폴더를 Muse 커스텀 스킬 폴더(`~/workspace/custom-skills/`)에 복사한다.
+2. 스킬에 `templates/AGENTS-추가문.md`가 있으면 그 내용을 `~/AGENTS.md`에 추가한다.
+3. `templates/방법.md`가 있고 `~/memory/방법.md`가 아직 없으면 복사해 방법 기록을 시작한다.
+
+## 출처
+
+- muse-active-learning 원본: https://github.com/shuo4476-ship-it/muse-active-learning (MIT License)
+- 이 저장소의 한글판은 원본을 번역하고, 간단한 작업 제외·승인 조건 축소 등 사용 방식에 맞게 조정한 버전이다.
